@@ -2,7 +2,7 @@
 <h3 align="center">WordPress Developer | Elementor Expert | Python Developer | AI Automation | CS Student</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-mujahid-sarfraz-2631a43b6"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="28"></a>
+  <a href="https://www.linkedin.com/in/mujahid-sarfraz-2631a43b6"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="28"></a>
   <a href="mailto:mujahidsarfrazsb@gmail.com"><img src="assets/badges/email.svg" alt="Email" height="28"></a>
   <a href="https://profiles.wordpress.org/mujahidwp/"><img src="assets/badges/wordpress.svg" alt="WordPress.org" height="28"></a>
   <a href="https://github.com/mujahidwp"><img src="assets/badges/github.svg" alt="GitHub" height="28"></a>
