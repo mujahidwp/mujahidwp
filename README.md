@@ -62,6 +62,6 @@ All of these are free, reviewed and published on the official **[WordPress.org d
 
 Open to internships, freelance WordPress work and collaboration.
 
-- 💼 **LinkedIn:** [Muhammad Mujahid Sarfraz](https://www.linkedin.com/in/muhammad-mujahid-sarfraz-2631a43b6)
+- 💼 **LinkedIn:** [Muhammad Mujahid Sarfraz](https://www.linkedin.com/in/mujahid-sarfraz-2631a43b6)
 - 📧 **Email:** [mujahidsarfrazsb@gmail.com](mailto:mujahidsarfrazsb@gmail.com)
 - 🧩 **WordPress.org:** [mujahidwp](https://profiles.wordpress.org/mujahidwp/)
