@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mujahid Sarfraz 👋</h1>
-<h3 align="center">WordPress & Software Developer · Computer Science Student</h3>
+<h3 align="center">WordPress Developer | Elementor Expert | Python Developer | AI Automation | Computer Science Student</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-mujahid-sarfraz-2631a43b6"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="28"></a>
